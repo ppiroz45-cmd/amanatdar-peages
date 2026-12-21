@@ -1,10 +1,8 @@
-{
-  "name": "amanatdar-clean-2026",
-  "compatibility_date": "2026-12-20",
-  "assets": {
-    "directory": ".",
-    "binding": "ASSETS"
-  }
-}
+name = "amanatdar"
+compatibility_date = "2026-11-17"
+workers_dev = true
+
+[assets]
+directory = "."
 
 
